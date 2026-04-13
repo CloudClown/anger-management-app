@@ -1,0 +1,27 @@
+const colors = {
+  primary: '#1D6A6A',
+  primaryLight: '#2A8F8F',
+  primaryDark: '#145050',
+  background: '#FAF8F2',
+  backgroundSecondary: '#F0EDE4',
+  accent: '#E8694A',
+  accentLight: '#F28B70',
+  text: '#2C2C2C',
+  textSecondary: '#6B6B6B',
+  textLight: '#999999',
+  white: '#FFFFFF',
+  success: '#4CAF50',
+  warning: '#FFC107',
+  danger: '#E8694A',
+  intensityLow: '#4CAF50',
+  intensityMid: '#FFC107',
+  intensityHigh: '#E8694A',
+  intensityExtreme: '#B71C1C',
+  cardShadow: '#00000015',
+  tabBarBackground: '#FFFFFF',
+  tabBarActive: '#1D6A6A',
+  tabBarInactive: '#999999',
+  divider: '#E8E5DD',
+} as const;
+
+export default colors;
